@@ -24,3 +24,9 @@ request("https://api.unsplash.com/photos?client_id=MyKeyHere", function (error, 
         }
       });
 ```
+To test the data in the browser I've also downloaden a chrome extension called JSON formatter. 
+Normally the data get shown like the image shown under and it is a mess and hard to read.
+![Screenshot 2021-03-28 at 22 05 11](https://user-images.githubusercontent.com/60734114/112766633-db6b8580-9012-11eb-8f93-cb721c413b61.png)
+
+And this extension shows the data more structured like JSON file:
+![Screenshot 2021-03-28 at 22 05 05](https://user-images.githubusercontent.com/60734114/112766631-da3a5880-9012-11eb-8765-333e012d35b1.png)
