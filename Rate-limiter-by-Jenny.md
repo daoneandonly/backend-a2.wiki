@@ -8,4 +8,36 @@ Essentially, a rate-limited application will say, "Hey, slow down," to unique us
 I want to use the rate limiter for the login feature so that if the user fails to log in 3 times the user gets a timeout and can't log in for a certain amount of time. 
 
 ### What did I choose?
-The rate limiter I chose for this project is [Express Rate Limit](https://github.com/nfriedly/express-rate-limit). I chose this one because it is a simple rate limiter that does the job (since I won't be doing very heavy stuff). The documentation on this rate limiter is very easy for users who have never used a rate limiter before, it explains the different possibilities without it getting to heavy or complicated. 
+The rate limiter I chose for this project is [Express Rate Limit](https://github.com/nfriedly/express-rate-limit). I chose this one because it is a simple rate limiter that does the job (since I won't be doing very heavy stuff). The documentation on this rate limiter is very easy for users who have never used a rate limiter before, it explains the different possibilities without it getting to heavy or complicated.
+
+### Installation and usage 
+
+You can install express rate limiter by typing in the following line into your terminal
+
+`npm install --save express-rate-limit` 
+
+And of course you have to require the rate limiter 
+
+`const rateLimit = require("express-rate-limit");`
+
+I want my rate limiter to limit the requests to 3, and when they do more requests than that they will get a timeout of a minute. 
+This can be on the amount of times the user fills in the wrong password of when someone tries to make 4 accounts in a short amount of time. 
+The code that I use for that is:
+```js
+const limiter = rateLimit({
+  windowMs: 1 * 60 * 1000, //1 min
+  max: 3,
+  handler: function(req, res /*, next*/) {
+
+    res.render('pages/errors/register-rate-limit', {
+      title: 'Timeout',
+
+    })
+  },
+
+});
+
+```
+
+### Resources
+Cloudflare. (z.d.). Attention Required! | Cloudflare. Geraadpleegd op 28 maart 2021, van https://www.cloudflare.com/learning/bots/what-is-rate-limiting/
