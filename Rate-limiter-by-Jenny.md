@@ -41,3 +41,5 @@ const limiter = rateLimit({
 
 ### Resources
 Cloudflare. (z.d.). Attention Required! | Cloudflare. Geraadpleegd op 28 maart 2021, van https://www.cloudflare.com/learning/bots/what-is-rate-limiting/
+
+Friedly, N. (z.d.). Nfriedly/express-rate-limit. Geraadpleegd op 28 maart 2021, van https://github.com/nfriedly/express-rate-limit
