@@ -9,12 +9,17 @@ Example:
 You sit at the table to order food in a restaurant you have an menu in front of you with food to choose from. 
 And the kitchen is preparing that food for you and deliver it back to you. But the critical thing in between them is the waiter, who is the API in this example. The waiter takes your request tells the kitchen (system) what to do and delivers the response back to you.
 
-## How I used it
-NPM to use request
-https://www.npmjs.com/package/request
-
-you can use it with some parameters:  
-**error, response & body**
+## Request NPM package
+I've downloaded an NPM package called request. Request is designed to be the simplest way possible to make http calls. It supports HTTPS and follows redirects by default. You can use it with some parameters: **error, response & body** . And it looks something like this:
+```javascript
+const request = require('request');
+request('http://www.google.com', function (error, response, body) {
+  console.error('error:', error); // Print the error if one occurred
+  console.log('statusCode:', response && response.statusCode); // Print the response status code if a response was received
+  console.log('body:', body); // Print the HTML for the Google homepage.
+});
+```
+## Unsplash API
 
 I want to use the Unsplash API to get some nice images to do some inspiration for your next vacation.
 So first I read some thing in the documentation about this API.  
@@ -34,6 +39,17 @@ request("https://api.unsplash.com/photos?client_id=MyKeyHere", function (error, 
         }
       });
 ```
+
+But if you use that API key you have to be very careful with it. It is a personal key so you don't want to upload that key in to you're Github page. And to do that you can add it do your dotenv file like this:
+```javascript
+API_KEY= your key here
+```
+And for your app.js to recognise your API key you have to do the following:
+```javascript
+const api_key = process.env.API_KEY;
+```
+
+## JSON formatter chrome extension
 To test the data in the browser I've also downloaden a chrome extension called JSON formatter. 
 Normally the data get shown like the image shown under and it is a mess and hard to read.
 ![Screenshot 2021-03-28 at 22 05 11](https://user-images.githubusercontent.com/60734114/112766633-db6b8580-9012-11eb-8f93-cb721c413b61.png)
