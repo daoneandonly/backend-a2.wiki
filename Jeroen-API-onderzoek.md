@@ -10,7 +10,16 @@ You sit at the table to order food in a restaurant you have an menu in front of 
 And the kitchen is preparing that food for you and deliver it back to you. But the critical thing in between them is the waiter, who is the API in this example. The waiter takes your request tells the kitchen (system) what to do and delivers the response back to you.
 
 ## Request NPM package
-I've downloaded an NPM package called request. Request is designed to be the simplest way possible to make http calls. It supports HTTPS and follows redirects by default. You can use it with some parameters: **error, response & body** . And it looks something like this:
+I've downloaded an NPM package called request. Request is designed to be the simplest way possible to make http calls. It supports HTTPS and follows redirects by default.
+
+```javascript
+npm install request
+```
+and 
+```javascript
+const request = require('request');
+```
+ You can use it with some parameters: **error, response & body** . And it looks something like this:
 ```javascript
 const request = require('request');
 request('http://www.google.com', function (error, response, body) {
