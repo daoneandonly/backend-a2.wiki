@@ -60,6 +60,23 @@ I used it to render the data from the API on a new page
 res.render('pages/bucketlist/imagesGrid', {title: 'images grid', imagesGridData: JSON.parse(body)}); 
 ```
 
+To access the data from the API is really simple. I've used EJS before and you can use this to render the data.
+```JSON
+"urls": {
+      "raw": "https://images.unsplash.com/photo-1612831818665-20956fccb5ee?ixid=MnwyMTg2ODN8MXwxfGFsbHwxfHx8fHx8Mnx8MTYxNzAwNzc1MA&ixlib=rb-1.2.1",
+      "full": "https://images.unsplash.com/photo-1612831818665-20956fccb5ee?crop=entropy&cs=srgb&fm=jpg&ixid=MnwyMTg2ODN8MXwxfGFsbHwxfHx8fHx8Mnx8MTYxNzAwNzc1MA&ixlib=rb-1.2.1&q=85",
+      "regular": "https://images.unsplash.com/photo-1612831818665-20956fccb5ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwyMTg2ODN8MXwxfGFsbHwxfHx8fHx8Mnx8MTYxNzAwNzc1MA&ixlib=rb-1.2.1&q=80&w=1080",
+      "small": "https://images.unsplash.com/photo-1612831818665-20956fccb5ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwyMTg2ODN8MXwxfGFsbHwxfHx8fHx8Mnx8MTYxNzAwNzc1MA&ixlib=rb-1.2.1&q=80&w=400",
+      "thumb": "https://images.unsplash.com/photo-1612831818665-20956fccb5ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwyMTg2ODN8MXwxfGFsbHwxfHx8fHx8Mnx8MTYxNzAwNzc1MA&ixlib=rb-1.2.1&q=80&w=200"
+    }
+```
+And if I want to get one of the images like the small one I have to use urls.small. And I choose a small sized image so that the page won't have to render that long, the raw image is really big. I use the following line of code with EJS. 
+```javascript
+<img src="<%=imagesGridData[1].urls.small %>" alt="">
+```
+And the same you can do for all the other information in a loop so you get all the information and images and the result with some styling looks like this:
+<img width="1381" alt="Screenshot 2021-03-29 at 10 54 09" src="https://user-images.githubusercontent.com/60734114/112812256-31751300-907d-11eb-9ea6-168a09c4a501.png">
+
 ## JSON formatter chrome extension
 To test the data in the browser I've also downloaden a chrome extension called JSON formatter. 
 Normally the data get shown like the image shown under and it is a mess and hard to read.
@@ -74,3 +91,4 @@ And this extension shows the data more structured like JSON file:
 * https://unsplash.com/documentation#list-photos
 * https://www.mulesoft.com/resources/api/what-is-an-api
 * https://www.npmjs.com/package/request
+* https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa
