@@ -49,6 +49,17 @@ And for your app.js to recognise your API key you have to do the following:
 const api_key = process.env.API_KEY;
 ```
 
+I've used this Unsplash API to render a new page with images and some data of the creators.
+So instead of the example above 
+```javascript 
+else{ console.log(body)
+```
+
+I used it to render the data from the API on a new page 
+```javascript 
+res.render('pages/bucketlist/imagesGrid', {title: 'images grid', imagesGridData: JSON.parse(body)}); 
+```
+
 ## JSON formatter chrome extension
 To test the data in the browser I've also downloaden a chrome extension called JSON formatter. 
 Normally the data get shown like the image shown under and it is a mess and hard to read.
