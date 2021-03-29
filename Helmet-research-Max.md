@@ -45,4 +45,15 @@ const app = express();
 app.use(helmet());
 ```
 
+## Why use helmet?
 
+Helmet includes 11 security measures for the HTTP header which will make your website more secure and safe for your users. 
+
+### What do these headers do?
+
+* DNS prefetch control: Browsers go through all the links of your website before a user clicks on the links. By doing this they attach the url to the IP address and that goes at the cost of a user's privacy.
+* Frame control: Protects your users against clickjacking attacks, an attack where hackers trick the user into clicking on something different from what the user sees. 
+* HTTP Strict-Transport-Security(HSTS): Only lets the browser connect to the website using HTTPS and not HTTP.
+* ieNoOpen: Is only used for older versions of internet explorer and saves potential unsafe downloads to soften the execution of HTML within the site.
+* NoSniff: Changes the header so the browser trusts the types that you give it and it doesn't try to figure that out itself.
+* xssFilter: Disables the buggy scripting filter that browsers use. 
