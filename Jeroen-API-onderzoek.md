@@ -1,5 +1,15 @@
 # Research for using API
+I chose the topic **#8 - Fetch a public external API from the server and render that data**.
+I was really interested on how you can use API with node & express.
 
+## What is an API
+API stands for Application Programming Interface. API is the messenger that takes request and tells a system what you want to do. And then returns a response back to you.
+
+Example:  
+You sit at the table to order food in a restaurant you have an menu in front of you with food to choose from. 
+And the kitchen is preparing that food for you and deliver it back to you. But the critical thing in between them is the waiter, who is the API in this example. The waiter takes your request tells the kitchen (system) what to do and delivers the response back to you.
+
+## How I used it
 NPM to use request
 https://www.npmjs.com/package/request
 
@@ -30,3 +40,10 @@ Normally the data get shown like the image shown under and it is a mess and hard
 
 And this extension shows the data more structured like JSON file:
 ![Screenshot 2021-03-28 at 22 05 05](https://user-images.githubusercontent.com/60734114/112766631-da3a5880-9012-11eb-8765-333e012d35b1.png)
+
+
+
+### Sources:
+* https://unsplash.com/documentation#list-photos
+* https://www.mulesoft.com/resources/api/what-is-an-api
+* https://www.npmjs.com/package/request
