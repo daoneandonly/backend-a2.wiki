@@ -29,6 +29,10 @@ My feature is login/register and Mongoose makes it easier to interface with your
 ## Mongoose features
 
 Within Mongoose you can use the validator, here's how to set it up
+
+At first, install it.
 ```
 npm install mongoose validator
 ```
+
+After that
