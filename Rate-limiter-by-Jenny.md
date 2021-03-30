@@ -20,9 +20,9 @@ And of course you have to require the rate limiter
 
 `const rateLimit = require("express-rate-limit");`
 
-I want my rate limiter to limit the requests to 3, and when they do more requests than that they will get a timeout of a minute. 
-This can be on the amount of times the user fills in the wrong password of when someone tries to make 4 accounts in a short amount of time. 
+I want to put my limiter on the post request of the login and register so people won't be able to make a lot of requests within a certain time frame. I want my rate limiter to limit the requests to 3, and when they do more requests than that they will get a timeout of a minute. 
 The code that I use for that is:
+
 ```js
 const limiter = rateLimit({
   windowMs: 1 * 60 * 1000, //1 min
