@@ -12,7 +12,7 @@ npm install mongoose --save
 ```
 
 After that we need to make a connection to our database with mongoose.
-```
+```javascript
 const mongoose = require('mongoose');
 mongoose.connect(process.env.DB_URI, {
 	useNewUrlParser: true,
