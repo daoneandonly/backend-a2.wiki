@@ -1,3 +1,4 @@
+![mongoose](https://user-images.githubusercontent.com/59015908/112973010-268bb280-9151-11eb-84c3-ea9672f69545.jpg)
 # What is Mongoose
 
 I picked the topic 'Use Mongoose to object model your database' and researched it. Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. Mongoose supports both promises and callbacks.
