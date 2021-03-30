@@ -7,7 +7,7 @@ Mongoose provides a straight-forward, schema-based solution to model your applic
 ## Using Mongoose
 To use mongoose you must first install it via the terminal.
 
-```ejs
+```javascript
 npm install mongoose --save
 ```
 
