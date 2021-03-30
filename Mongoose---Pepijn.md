@@ -35,4 +35,30 @@ At first, install it.
 npm install mongoose validator
 ```
 
-After that
+After that declare it into your code.
+```
+const validator = require('validator')
+```
+
+You can make different schemas. It can be very nice and clean to make a different folder for all your models and schemas and make them like the following:
+```
+const emailSchema = new mongoose.Schema({
+  email: {
+    type: String,
+    required: true,
+    unique: true,
+    lowercase: true,
+    validate: (value) => {
+      return validator.isEmail(value)
+    }
+  }
+})
+
+module.exports = mongoose.model('Email', emailSchema)
+```
+We can give our schema various options like: type, required, unique, lowercase and now we can validate our email value and it will validate if the email is a real email. The other ones can also be very handy for a login/register feature. With the unique: true, all email's have to be unique and all emails will return in lowercase to the database.
+
+At the end of the code we export this schema which means we can import it into our javascript file like so:
+```
+const emailSchema = require('./models/emailSchema');
+```
