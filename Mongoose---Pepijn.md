@@ -65,3 +65,8 @@ const emailSchema = require('./models/emailSchema');
 ```
 
 After we did this we can see all the incoming data in our database and we are using Mongoose succesfully.
+
+## Sources
+Mongoose. (n.d.). Mongoose v5.12.2: Getting Started. Mongoosejs. https://mongoosejs.com/docs/index.html
+
+Nick Karnik. (2019, June 7). Introduction to Mongoose for MongoDB. FreeCodeCamp.Org. https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/#:%7E:text=by%20Nick%20Karnik-,Introduction%20to%20Mongoose%20for%20MongoDB,of%20those%20objects%20in%20MongoDB.
