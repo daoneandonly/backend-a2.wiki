@@ -62,3 +62,5 @@ At the end of the code we export this schema which means we can import it into o
 ```
 const emailSchema = require('./models/emailSchema');
 ```
+
+After we did this we can see all the incoming data in our database and we are using Mongoose succesfully.
