@@ -7,12 +7,12 @@ Mongoose provides a straight-forward, schema-based solution to model your applic
 ## Using Mongoose
 To use mongoose you must first install it via the terminal.
 
-```ejs
+```
 npm install mongoose --save
 ```
 
 After that we need to make a connection to our database with mongoose.
-```javascript
+```ejs
 const mongoose = require('mongoose');
 mongoose.connect(process.env.DB_URI, {
 	useNewUrlParser: true,
