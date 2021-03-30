@@ -4,4 +4,6 @@ I picked the topic 'Use Mongoose to object model your database' and researched i
 
 ## Using Mongoose
 
-```npm install mongoose --save```
+```
+npm install mongoose --save
+```
