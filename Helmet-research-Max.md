@@ -6,7 +6,7 @@
 
 According to helmet themselves, is helmet a connect-style middleware which is compatible with frameworks like express. Connect is a HTTP server framework that glues various middleware together that handle requests. Helmet contains 11 smaller middle-wares within it. 
 
-``` 
+```js
 // This
 app.use(helmet());
 
@@ -36,7 +36,7 @@ npm install helmet
 
 After that you gotta write the following in your server to make sure it runs.
 
-``` 
+```js 
 const express = require("express");
 const helmet = require("helmet");
 
@@ -57,3 +57,5 @@ Helmet includes 11 security measures for the HTTP header which will make your we
 * ieNoOpen: Is only used for older versions of internet explorer and saves potential unsafe downloads to soften the execution of HTML within the site.
 * NoSniff: Changes the header so the browser trusts the types that you give it and it doesn't try to figure that out itself.
 * xssFilter: Disables the buggy scripting filter that browsers use. 
+
+## Sources
