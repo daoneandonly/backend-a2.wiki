@@ -59,3 +59,9 @@ Helmet includes 11 security measures for the HTTP header which will make your we
 * xssFilter: Disables the buggy scripting filter that browsers use. 
 
 ## Sources
+* Helmet. (n.d.). Helmet. Retrieved April 1, 2021, from https://helmetjs.github.io
+* Strict-Transport-Security - HTTP | MDN. (2021, February 19). Developer Mozilla. https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
+* Wikipedia contributors. (2021, January 24). Clickjacking. Wikipedia. https://en.wikipedia.org/wiki/Clickjacking
+* Referer header: privacy and security concerns - Web security | MDN. (2021, March 2). Developer Mozilla. https://developer.mozilla.org/en-US/docs/Web/Security/Referer_header:_privacy_and_security_concerns
+* Security Best Practices for Express in Production. (n.d.). Expressjs. Retrieved April 1, 2021, from https://expressjs.com/en/advanced/best-practice-security.html#dont-use-deprecated-or-vulnerable-versions-of-express
+
