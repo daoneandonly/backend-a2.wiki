@@ -1,12 +1,10 @@
 ## Hash the passwords you store in the database
-
-Ik heb de topic hasing passwords onderzocht. Mijn feature is namelijk inloggen en registreren en ik zou ook graag de passwords secure op mijn server willen hebben voor de gebruikers. Ik ben op het internet het volgende tegen gekomen.
-
-Storing passwords in cleartext is the equivalent of writing them down in a piece of digital paper. If an attacker was to break into the database and steal the passwords table, the attacker could then access each user account. This problem is compounded by the fact that many users re-use or use variations of a single password, potentially allowing the attacker to access other services different from the one being compromised. That all sounds like a security nightmare! A more secure way to store a password is to transform it into data that cannot be converted back to the original password. This mechanism is known as hashing.
+You can compare storing passwords in cleartext as the equivalent of writing them down on a digital piece of paper. If passwords are stored this was an attacker would have easy acces these passwords and to each user account in the database. This is a big problem if you look at the fact that a lot of these users re-use or use variations of a single password, potentially allowing the attacker to access other services different from the one being compromised. So what can be done about it? The answer is hashing the users password. This means that a password is stored into data that cannot be converted back to the original password.
 
 ### What is hashing about?
-By dictionary definition, hashing refers to "chopping something into small pieces" to make it look like a "confused mess". That definition closely applies to what hashing represents in computing.
-In cryptography, a hash function is a mathematical algorithm that maps data of any size to a bit string of a fixed size. We can refer to the function input as message or simply as input. The fixed-size string function output is known as the hash or the message digest. As stated by OWASP, hash functions used in cryptography have the following key properties:
+/  As stated by OWASP, hash functions used in cryptography have the following key properties:/
+
+If you look at the dictionary definition, hashing means "chopping something into small pieces" to make it look like a "confused mess". You could say this applies to hashing a password. In cryptography, a hash function is a mathematical algorithm that maps data of any size to a bit string of a fixed size. We can refer to the function input as message or simply as input. The fixed-size string function output is known as the hash or the message digest (Auth0, 2018). Hash functions that are used in cryptography have the following key properties: 
 
 • It's easy and practical to compute the hash, but "difficult or impossible to re-generate the original input if only the hash value is known."
 • It's difficult to create an initial input that would match a specific desired output.
@@ -15,10 +13,11 @@ Thus, in contrast to encryption, hashing is a one-way mechanism. The data that i
 ![hashing](https://cdn.auth0.com/blog/hashing-one-way-road-to-security/hash-flow.png)
 
 ### Limitations of Hash Functions
-Hashing seems pretty robust. But if an attacker breaks into the server and steals the password hashes, all that the attacker can see is random-looking data that can't be reversed to plaintext due to the architecture of hash functions. An attacker would need to provide an input to the hash function to create a hash that could then be used for authentication, which could be done offline without raising any red flags on the server.
-The attacker could then either steal the cleartext password from the user through modern phishing and spoofing techniques or try a brute force attack where the attacker inputs random passwords into the hash function until a matching hash is found.
+It may seem like hashing is robust, but if an attacker tries to steal the users passwords, and ends up with the hashed passwords, all that the attacker can see is data that is randomly generated and can't be reversed to plaintext due to the architecture of hash functions. An attacker would need to provide an input to the hash function to create a hash that could then be used for authentication, which could be done offline without raising any red flags on the server. The attacker could then either steal the cleartext password from the user through modern phishing and spoofing techniques or try a brute force attack where the attacker inputs random passwords into the hash function until a matching hash is found.
 
-A brute-force attack is largely inefficient because the execution of hash functions can be configured to be rather long. This hashing speed bump will be explained in more detail later. Does the attacker have any other options?
+A brute-force attack is largely inefficient because the execution of hash functions can be configured to be rather long. But does the attacker have any other options?
+
+Hashing is used for this project to protect the passwords of our users. We have used the npm package bcrypt to include the hashing. 
 
 ### Bronvermelding
 
