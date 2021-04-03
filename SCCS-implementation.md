@@ -39,3 +39,12 @@ To build SCCS to our used CSS we need to build it. I've chosen for the package `
 
 ### Dev environment
 To make life easier for the devs, I've added an additional package called `concurently`. With the use of our npm script `npm run dev`, it allows us to run the `sass --watch` and `nodemon` processes at the same time 🎉 .
+
+
+## Sources
+The Sass team (2021), [Sass Guide](https://sass-lang.com/guide) found at [https://sass-lang.com/guide](https://sass-lang.com/guide).
+
+The Sass team (2021), [Sass Documentation](https://sass-lang.com/documentation) found at [https://sass-lang.com/documentation](https://sass-lang.com/documentation).
+
+kimmobrunfeldt (2021), [Concurently NPM Page](https://www.npmjs.com/package/concurrently) found at [https://www.npmjs.com/package/concurrently](https://www.npmjs.com/package/concurrently).
+
