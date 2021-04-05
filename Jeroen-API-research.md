@@ -9,8 +9,21 @@ Example:
 You sit at the table to order food in a restaurant you have an menu in front of you with food to choose from. 
 And the kitchen is preparing that food for you and deliver it back to you. But the critical thing in between them is the waiter, who is the API in this example. The waiter takes your request tells the kitchen (system) what to do and delivers the response back to you.
 
+## NPM packages
+I've did some research to some packages that you can use for making HTTP requests.
+- **Standard HTTP library** : You can use it without downloading any packages. But the downside of this standard HTTP library is that it isn't that user friendly. You still need a lot of code for your API. But I think there are better alternatives for my usage.
+
+
+- **Request** : Request makes things a lot easier for the user. You need less code to start using the API. And the code is easier to read for me as an non expert. 
+
+- **Axios** : Axios is a Promise based HTTP client. With promises you have an advantage when you dealing with more complicated code. But my code is not that complicated so I don't think this is the best option for this API. Maybe if the code was more complicated I could have a better use for Axios.
+
+- **SuperAgent** : Superagent is similar to Axios. Some things that you can do with this package is a chain requests like query(). And you dont have to parse the JSON response yourself.
+
+
 ## Request NPM package
-I've downloaded an NPM package called request. Request is designed to be the simplest way possible to make http calls. It supports HTTPS and follows redirects by default.
+I've downloaded an NPM package called request. Request is designed to be the simplest way possible to make http calls. It supports HTTPS and follows redirects by default. I've chose this package because it used by a lot of people so if I run in to any problems there is more information to find on google. And the package is shorter and more simple than the basic HTTP library, so easier to understand for me as a non expert.
+
 
 ```javascript
 npm install request
@@ -101,3 +114,4 @@ And this extension shows the data more structured like JSON file:
 * https://www.mulesoft.com/resources/api/what-is-an-api
 * https://www.npmjs.com/package/request
 * https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa
+* https://www.twilio.com/blog/2017/08/http-requests-in-node-js.html
